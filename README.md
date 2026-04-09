@@ -1,4 +1,4 @@
-# Individual reflection — Phạm Đoàn Phương Anh (2A202600257_Pham)
+# Individual reflection — Phạm Đoàn Phương Anh (2A202600257)
 
 **1\. Reflection**
 
