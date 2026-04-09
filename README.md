@@ -36,7 +36,7 @@ Mình cũng học được rằng vai trò leader không chỉ là chia task, m�
 * quyết định trade-off giữa “đúng về kỹ thuật” và “chạy được trong demo”  
 * và giữ scope không bị phình ra (đặc biệt khi có nhiều ý tưởng hấp dẫn)
 
-## **3\. Nếu làm lại**
+**3\. Nếu làm lại**
 
 Nếu có cơ hội làm lại, mình sẽ:
 
@@ -46,7 +46,7 @@ Nếu có cơ hội làm lại, mình sẽ:
 
 Điều này sẽ giúp team tiết kiệm rất nhiều thời gian debug ở giai đoạn cuối.
 
-## **4\. AI giúp gì / AI sai gì**
+**4\. AI giúp gì / AI sai gì**
 
 * **Giúp:** AI hỗ trợ rất tốt trong việc generate code nhanh, debug từng phần nhỏ, và gợi ý cách tổ chức pipeline giữa các component  
 * **Sai/mislead:** AI thường assume case “happy path” và ít đề cập đến failure modes. Nếu làm theo hoàn toàn, hệ thống sẽ rất dễ vỡ khi gặp input thực tế
