@@ -30,6 +30,8 @@ Trước hackathon, mình nghĩ vấn đề chính của AI product là chọn m
 * **System design quan trọng hơn model choice**  
 * Một sản phẩm AI tốt không phải là “model thông minh nhất”, mà là **hệ thống xử lý được khi model sai**
 
+Hệ thống được xây dựng bởi AI cho ra kết quả rất không đáng tin nên cần phải nghĩ một ý tưởng khác để thay thế, vì vậy mình đã nghĩ ngay đến trò **"Tam Sao Thất Bản"**, cùng tính chất với cách giải quyết của team: người nói -> model thu thập thông tin -> model nói lại với 1 model khác -> kết quả sẽ chuẩn hơn vì mỗi model đều có tri thức có sẵn (knowledge based), nên chúng không cần phải nói chuyện với nhau (Không phải multi agent), các model có thể tự sửa lỗi cho nhau theo knowledge based sẵn có. 
+
 Hơn thế nữa, trong lúc quan sát teammate cố gắng để handle hết test case thì mình cũng tự nghĩ thêm cách để giải quyết vấn đề và vẫn nhẹ nhàng, để mọi người không phải test quá nhiều case edge về việc text từ voice có quá nhiều nhiễu (đây chắc chắn là một bài khó mà mình và teammate chưa làm bao giờ) => mình đã dùng một model LLM khác để viết đè lên kết quả từ model trước, đây cũng là một phương pháp mà các thầy/cô đã giới thiệu ở các bài học trước
 
 Mình cũng học được rằng vai trò leader không chỉ là chia task, mà là:
